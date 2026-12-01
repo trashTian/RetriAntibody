@@ -78,6 +78,14 @@ The task-specific READMEs describe how to reproduce:
 
 Released frozen caches and intermediate artifacts can be used for exact reproduction without recomputing expensive retrieval representations.
 
+## Data
+
+The original benchmark data are from the **ATUE (AnTibody Understanding Evaluation)** benchmark released with EATLM:
+
+https://github.com/dqwang122/EATLM
+
+Please follow the original EATLM repository and its ATUE release instructions to obtain the benchmark data. Task-specific preprocessing and independent-test construction used in RetriAntibody are documented in the corresponding task directories.
+
 ## Main evaluation settings
 
 The reported experiments use seeds:
