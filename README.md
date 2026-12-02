@@ -84,7 +84,11 @@ The original benchmark data are from the **ATUE (AnTibody Understanding Evaluati
 
 https://github.com/dqwang122/EATLM
 
-Please follow the original EATLM repository and its ATUE release instructions to obtain the benchmark data. Task-specific preprocessing and independent-test construction used in RetriAntibody are documented in the corresponding task directories.
+The raw data used to construct the independent paratope evaluation set are from **ParaEM**:
+
+https://github.com/kimtaegyuu/ParaEM/tree/main/data
+
+Please follow the original repositories to obtain the corresponding datasets. Task-specific preprocessing and independent-test construction used in RetriAntibody are documented in the corresponding task directories.
 
 ## Main evaluation settings
 
